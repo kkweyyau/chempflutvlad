@@ -40,6 +40,7 @@ dependencies:
   google_fonts: ^9.0.0
   smooth_page_indicator: ^3.0.0
   material_ui: ^1.11.1
+  widgetbook_annotation: ^3.7.0
   
 
 dev_dependencies:
