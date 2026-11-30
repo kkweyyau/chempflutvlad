@@ -91,7 +91,6 @@ class CreatePage extends StatelessWidget {
                       ),
                     ),
 
-
                     const AppTextField(
                       labelText: 'Email',
                     ),
@@ -112,7 +111,7 @@ class CreatePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 30),
-
+              
               Padding(
                 padding: const EdgeInsets.only(left: 52.0, right: 52.0),
                 child: SizedBox(
